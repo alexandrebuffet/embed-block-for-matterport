@@ -15,6 +15,7 @@ composer.lock
 webpack.config.js
 phpcs.xml
 phpunit.xml
+vitest.config.mjs
 .nvmrc
 .distignore
 .gitignore
