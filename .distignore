@@ -5,6 +5,7 @@
 /.git
 /.github
 /.wordpress-org
+/tests
 
 # Build and config files
 package.json
@@ -13,6 +14,8 @@ composer.json
 composer.lock
 webpack.config.js
 phpcs.xml
+phpunit.xml
+.nvmrc
 .distignore
 .gitignore
 
