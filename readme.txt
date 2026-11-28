@@ -67,7 +67,9 @@ If your page builder supports oEmbed, it should work because Matterport is added
 
 == Screenshots ==
 
-1. Matterport model embed in block editor.
+1. A Matterport model embedded in the block editor, resized for smaller devices.
+2. The Matterport Embed block in the block inserter.
+3. Paste a Matterport model link in the Matterport Embed block.
 
 == Changelog ==
 
