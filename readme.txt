@@ -5,8 +5,8 @@ Tags:              matterport, oembed, embed, 3d, virtual model
 Contributors:      alexandrebuffet, bsaweb, sebastienserre
 Requires at least: 5.0
 Requires PHP:      7.1
-Tested up to:      7.1
-Stable tag:        1.3.0
+Tested up to:      7.2
+Stable tag:        1.4.0
 Text Domain:       embed-block-for-matterport
 License:           GPLv2
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
@@ -70,6 +70,12 @@ If your page builder supports oEmbed, it should work because Matterport is added
 1. Matterport model embed in block editor.
 
 == Changelog ==
+
+= 1.4.0 =
+
+-   Update tested up WordPress version to 7.2.
+-   Fix: pasting a Matterport URL now applies the Matterport Embed variation.
+-   Fix: Matterport embeds saved with previous versions become responsive again when edited.
 
 = 1.3.0 =
 
