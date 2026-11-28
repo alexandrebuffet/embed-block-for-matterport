@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update tested up WordPress version to 7.2.
 
+### Fixed
+
+- Pasting a Matterport URL now applies the Matterport Embed variation (the URL pattern never matched).
+- Matterport embeds saved with previous versions become responsive again when edited.
+
 ## [1.3.0] - 2026-09-14
 
 ### Changed

@@ -74,6 +74,8 @@ If your page builder supports oEmbed, it should work because Matterport is added
 = 1.4.0 =
 
 -   Update tested up WordPress version to 7.2.
+-   Fix: pasting a Matterport URL now applies the Matterport Embed variation.
+-   Fix: Matterport embeds saved with previous versions become responsive again when edited.
 
 = 1.3.0 =
 
