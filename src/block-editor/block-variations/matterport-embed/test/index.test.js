@@ -1,4 +1,9 @@
 /**
+ * External dependencies
+ */
+import { describe, expect, it, vi } from 'vitest';
+
+/**
  * WordPress dependencies
  */
 import { registerBlockVariation } from '@wordpress/blocks';
@@ -10,12 +15,9 @@ import { applyFilters } from '@wordpress/hooks';
 import '..';
 
 // A global of the editor (wp.blocks), not a dependency of the plugin.
-jest.mock(
-	'@wordpress/blocks',
-	() => ( { registerBlockVariation: jest.fn() } ),
-	{ virtual: true }
-);
-jest.mock( '../../../../icons', () => ( { embedMatterportIcon: 'icon' } ) );
+vi.mock( '@wordpress/blocks', () => ( { registerBlockVariation: vi.fn() } ) );
+// The icon is JSX, which Vite does not parse in .js files.
+vi.mock( '../../../../icons', () => ( { embedMatterportIcon: 'icon' } ) );
 
 const getVariation = () => {
 	const [ blockName, variation ] = registerBlockVariation.mock.calls[ 0 ];
