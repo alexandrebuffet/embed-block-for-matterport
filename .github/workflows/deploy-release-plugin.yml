@@ -26,6 +26,11 @@ jobs:
                       echo "::error::Tag $GITHUB_REF_NAME points at a commit that is not on main. Merge the release branch into main (merge commit, not squash) before tagging."
                       exit 1
                   fi
+            # @wordpress/scripts needs Node ^22.22.2, newer than some runner defaults.
+            - name: Set up Node
+              uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+              with:
+                  node-version-file: .nvmrc
             - name: Build
               run: |
                   npm ci
