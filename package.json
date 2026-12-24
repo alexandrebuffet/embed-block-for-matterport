@@ -27,7 +27,7 @@
         "@wordpress/components": "^45.0.0",
         "@wordpress/hooks": "^5.2.0",
         "@wordpress/i18n": "^7.2.0",
-        "@wordpress/scripts": "^37.2.0",
+        "@wordpress/scripts": "^37.3.0",
         "vite": "^8.4.0",
         "vitest": "^5.1.2"
     }
